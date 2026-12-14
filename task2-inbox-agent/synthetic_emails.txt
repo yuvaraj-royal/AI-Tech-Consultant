@@ -1,0 +1,52 @@
+﻿Import 600 pet-care listings|I exported 600 groomers from my old directory and put the city and postal code in separate CSV columns. Which Brilliant Directories import screen should I use for the first 25 test records?
+Category CSV uses parent labels|My wellness directory needs Massage under Wellness. How can I import parent and child categories from one CSV without making Massage a top-level category?
+Keep old member IDs during migration|We're moving a contractors directory this month. Can I use the ID column from my old CMS to match an existing member when I run a CSV update?
+Show only paying listings|Free and premium photographers both show up in our directory. Where do I control which membership plans appear in search results?
+Transfer a claimed listing|A restaurant has a new manager and the old owner claimed its listing with a personal address. Where can our admin change the member associated with the listing?
+Member welcome email|Our association wants members to receive a welcome email after signing up. Where can I edit the default welcome template before launch?
+A mailbox for our directory|We added support@example.org as a forwarder but staff also want to sign in and compose mail. What is the difference between a forwarder and a mailbox?
+SMTP test fails today|I updated our SMTP settings yesterday and the test notification still doesn't arrive. We send event reminders today. Where should I start checking the email setup?
+Hide private contact details|Our instructors want their profile visible but their personal address hidden. Is there a setting controlling which listing contact fields show publicly?
+Custom domain at launch|Our directory currently uses its temporary subdomain. How do I plan the switch to a custom domain without taking our public site offline?
+CNAME with existing MX records|Our DNS zone already has MX records for staff mail. Which records should I preserve when connecting the www host to our directory?
+SSL page warning|The browser says our directory is insecure after we pointed DNS to Brilliant Directories today. Where do I check whether the SSL certificate is ready?
+Redirect the old www domain|We rebranded our local business directory and now use a new address. Is there a way to keep old listing links working after a domain change?
+Homepage logo cropping|Our new logo looks good on desktop but is cropped on mobile. Where do I adjust the logo and preview the homepage header?
+Change widget placement|The featured members widget is above the search box on our homepage. How do I move it down without rebuilding the whole page?
+Theme color planning|No rush: we're planning a redesign next month. Where can I preview a theme color change before making it visible to members?
+Social media profiles|The Facebook icon in our footer points to an old page. Where do I update site-wide social profile links?
+Member plan upgrades|Premium members should be able to add more photos than free members. Where do I configure the limits and see what an existing subscriber gets?
+Trial coupon only for annual plan|We want first-time members to get a discount on the annual plan, but the coupon appears on monthly checkout as well. Where can we limit eligibility?
+Connect Stripe test account|We're setting up a staging directory. How can I test checkout with Stripe without charging a real card?
+PayPal button missing|The payment page only shows a card form after I configured PayPal. Where do I check which gateways are available on that membership plan?
+View member invoice history|An organization asked for copies of invoices for its annual memberships. Where does an admin view payment history associated with a member?
+Update organization billing contact|Our finance address changed. Where should I update the billing email for the directory subscription so invoices reach the new shared inbox?
+Change renewal date|A member wants annual renewal to align with the fiscal year. Where can I see the renewal date and plan terms before making changes?
+Refund duplicate renewal|Our organization sees two annual renewal charges for the same date. Please refund the duplicate payment to the original card and confirm before close of business.
+Chargeback warning|I canceled last week but there is another charge on my statement. I will file a chargeback if no one can explain it.
+Money back after launch delay|We bought the setup add-on expecting to go live yesterday. Please tell me who can look at a money back request for the add-on.
+Unauthorized directory login|An admin login came from a city where none of us work. We also found a new account with admin privileges. Can someone investigate the unauthorized access?
+Suspicious member attachment|One of our vendors says a message sent from the directory contained a phishing link. We did not open it. Who should we alert?
+Listing form security vulnerability|A tester says they found a security vulnerability in our public listing form. How can they report it privately to your team?
+Exposed member spreadsheet|Our volunteer found what appears to be a leaked export containing member addresses and phone numbers. We need a secure way to share the details.
+Lawyer asks for preservation|Our lawyer asked us to preserve account records related to a disputed listing. Who handles requests like this and what information do they need?
+Copyright notice on listing photo|A photographer claims a business uploaded their copyrighted image to our public directory. Where can we submit the copyright notice?
+Privacy complaint from a member|A member sent us a GDPR data erasure request. We need to know who reviews it before we make changes to the listing or billing records.
+Formal complaint about downtime|This is a formal complaint about the way our outage report was handled. Three merchants say they could not renew during the incident.
+Escalate unanswered tickets|We feel ignored after two replies that did not address the missing leads. Please escalate this to someone who can review the history.
+Search results show wrong city|Several electricians in Austin appear when visitors search for Dallas. Is there a way to check geocoding or the location fields for the affected listings?
+Map pin for mobile service|Our locksmith travels to customers and has no storefront. Can a service-area listing show its operating cities without a street address?
+Image gallery size|Our venue members want to upload large photos. What dimensions should we use so portfolio images fit their listing galleries?
+Disable reviews for one plan|We want to test reviews with our premium plan first. Is review visibility configurable by membership plan?
+Approve listing edits|We moderate new listings but members can currently edit descriptions without our review. Where do we check approval settings?
+Import categories into second website|We're creating a separate directory for another region. Is there a supported way to export categories from one site and import them into another?
+Newsletter opt-in field|The newsletter integration is enabled but we want an explicit opt-in checkbox on the member signup form. Where are signup fields edited?
+Event time zone display|An event scheduled at 7 pm shows at a different time on another staff member's screen. Where can we check the site time zone?
+Reset a member password|A member says the reset email is missing and wants us to help them sign in. What is the normal member password reset process?
+Contact form goes to ex-staff|Replies to our general contact form still go to a former employee. Where is the address for those notifications configured?
+Edit searchable custom field|We added a field for wheelchair accessibility. Can visitors filter listings by the value members choose in that custom field?
+Regional homepage landing page|We're setting up a local trades directory and want a second landing page aimed at one county. Where should a new admin begin?
+Change directory language labels|Our bilingual group wants to change the wording of the search button and signup headings. Which settings control public labels?
+Export leads before quarterly meeting|The team needs a report of directory leads for our quarterly meeting. Is there an export available from the admin dashboard?
+Site down ahead of local expo|Our public directory is showing an error today and the local expo starts in two hours. What information should I collect for the support team?
+No rush on test member accounts|We're planning ahead and want to create test accounts for two memberships. What's the simplest way to test the signup flow from an ordinary visitor's perspective?

@@ -1,0 +1,12 @@
+﻿Greenway Contractors Directory — kickoff, 9 December
+Maya (client): We have 240 landscaper records in a spreadsheet and want to invite half the vendors in January.
+Owen (implementation): Let's test the categories and a small member batch before working with the full export.
+[REQ category-import must] Import the existing service categories from a CSV file into Brilliant Directories.
+[AC category-import] A test CSV creates five named categories without duplicate names.
+[REQ member-import must] Import the approved contractor members from a CSV file into Brilliant Directories.
+[DEP member-import category-import] The category import must be verified before importing the member batch.
+[AC member-import] Ten test members appear in the directory with their supplied business names and email addresses.
+Maya: Our previous website still receives mail at the shared support address.
+[REQ email-forwarding should] Configure an email forwarder for the directory support address to our existing shared inbox.
+[AC email-forwarding] A test message reaches the shared inbox from an external address.
+[OUT legacy-reviews] Historical reviews and ratings are outside the January launch scope.

@@ -1,0 +1,9 @@
+﻿Greenway Contractors Directory — follow-up, 16 December
+Maya: The pilot region is smaller than we thought. Some merchants are still getting consent to appear in the listings.
+[MOD member-import must] Import only the 60 approved pilot contractors for the first launch instead of the full approved contractor batch.
+[AC member-import] The live directory includes the 60 approved pilot records and none of the pending records.
+[REMOVE email-forwarding] Drop email forwarding from the launch scope because our support inbox is already in place.
+[REQ custom-domain should] Connect the custom www domain before sharing the pilot site publicly.
+[AC custom-domain] The directory opens at the agreed public HTTPS address.
+[OUT salesforce-sync] Keep real-time Salesforce synchronization outside the pilot scope and revisit it after launch.
+Owen: The category import remains as agreed in the kickoff.

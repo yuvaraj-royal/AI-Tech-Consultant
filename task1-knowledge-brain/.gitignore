@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+/data/knowledge_brain.sqlite3*
+/data/chroma/.ingestion.lock

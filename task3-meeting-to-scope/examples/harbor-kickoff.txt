@@ -1,0 +1,9 @@
+﻿Harbor Market Guide — public launch planning call
+Lea (client): We want visitors to discover neighborhood merchants from their phones before the summer fair.
+[REQ mobile-logo must] Update the directory header logo and check its layout on phones and desktop screens.
+[AC mobile-logo] The approved logo can be seen in full at mobile and desktop widths.
+[REQ social-links should] Configure the site's Instagram and Facebook profile links using the approved URLs.
+[AC social-links] Both public social icons open the correct profiles.
+[REQ featured-widget could] Configure a homepage widget for featured market members.
+[AC featured-widget] The homepage displays the approved storefront list in the featured section.
+[OUT event-booking] A public event-booking and ticketing feature is deferred until after the fair.

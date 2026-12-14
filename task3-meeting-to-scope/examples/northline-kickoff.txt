@@ -1,0 +1,10 @@
+﻿Northline Association — membership portal kickoff
+Sasha (client): Our old site redirects visitors to a temporary address and only staff know where their payment records live.
+[REQ custom-domain must] Connect our custom www domain to the Brilliant Directories membership website.
+[AC custom-domain] The www address serves the membership home page over HTTPS.
+[REQ invoice-history should] Give staff a documented workflow to find an existing member's invoice history.
+[AC invoice-history] A staff reviewer can find two sample invoices for a test member.
+[REQ welcome-email should] Configure the new-member welcome email template for the association's signup flow.
+[DEP welcome-email custom-domain] Finalize the domain before verifying public links in the welcome email.
+[AC welcome-email] A test signup receives the approved welcome copy and the correct sign-in URL.
+[OUT accounting-sync] Syncing subscriptions into our accounting platform is outside this phase.

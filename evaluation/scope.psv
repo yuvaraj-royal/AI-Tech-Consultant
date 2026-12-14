@@ -1,0 +1,26 @@
+priority|action|feature|category
+must|requirement|member search|native
+should|requirement|category browsing|native
+could|requirement|profile previews|native
+must|requirement|invoice downloads|native
+should|requirement|password reset|native
+must|requirement|custom branding|configuration
+should|requirement|domain mapping|configuration
+could|requirement|email forwarding|configuration
+must|requirement|Stripe checkout|configuration
+should|requirement|weekly newsletters|configuration
+must|requirement|warehouse synchronization|custom_development
+should|requirement|a payroll connector|custom_development
+could|requirement|a geofencing webhook|custom_development
+must|requirement|a proprietary scoring engine|custom_development
+should|requirement|a legacy ERP bridge|custom_development
+must|requirement|offline editing|needs_clarification
+should|requirement|multilingual search|needs_clarification
+could|requirement|a chatbot|needs_clarification
+must|requirement|voice navigation|needs_clarification
+should|requirement|video conferencing|needs_clarification
+should|out_of_scope|mobile payments|native
+should|out_of_scope|bulk invitations|configuration
+should|out_of_scope|a custom analytics feed|custom_development
+should|out_of_scope|social login|native
+should|out_of_scope|SMS alerts|configuration
